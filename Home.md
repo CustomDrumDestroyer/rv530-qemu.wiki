@@ -13,7 +13,9 @@ and runs the card's 3D work on your GPU through Vulkan.
    build one), and check what you need.
 2. **[[Installing Snow Leopard]]**: from your own install media to the
    accelerated desktop.
-3. **[[Troubleshooting]]** and the **[[FAQ]]** when something goes wrong or
+3. **[[Features]]**: what you can turn on in the VM, such as drag and drop,
+   clipboard sync, resizing, and sound.
+4. **[[Troubleshooting]]** and the **[[FAQ]]** when something goes wrong or
    you have a question.
 
 For developers: **[[Building from Source]]**, and the repository's

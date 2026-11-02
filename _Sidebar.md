@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Installing Snow Leopard]]
+- [[Features]]
 - [[Building from Source]]
 - [[Troubleshooting]]
 - [[FAQ]]

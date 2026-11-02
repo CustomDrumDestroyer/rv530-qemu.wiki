@@ -70,6 +70,7 @@ python -c 'import Quartz; print Quartz.CGDisplayUsesOpenGLAcceleration(Quartz.CG
 
 ## Extras
 
+**[[Features]]** describes what the VM can do and how to turn each feature on.
 `snowleopard/README.md` lists the launcher's options: CPUs and memory,
 resolutions up to 2560x1600, refresh rates above 60 Hz, USB audio, ssh, and
 the optional guest agent for drag and drop, clipboard sync, and resizing the
