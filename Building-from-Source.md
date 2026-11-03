@@ -57,6 +57,6 @@ On macOS, add `CC=clang`.
 ## Making a package
 
 `scripts/package/build-release.sh NAME OUTDIR` builds a relocatable package
-like the ones on the Releases page. Pushing a tag such as `v0.1.0` runs
+like the ones on the Releases page. Pushing a tag such as `v2026.11.02` runs
 `.github/workflows/release.yml`, which builds all three and publishes a
 release.

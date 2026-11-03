@@ -91,9 +91,12 @@ the agent installed, the guest picks the fastest rate by itself.
 
 ## Sound
 
-`AUDIO=usb` adds a USB audio output, which Apple's own driver uses. On Linux it
-plays through PipeWire by default, and on a Mac through Core Audio; `AUDIO_BACKEND`
-picks another one. It's output only, with no microphone input.
+`AUDIO=usb` adds a USB audio output, which Apple's own driver uses. On a Mac it
+plays through Core Audio. On Linux it uses the first of PipeWire, PulseAudio, and
+ALSA that QEMU can load. The pre-built Linux package has PulseAudio and ALSA;
+PulseAudio also works on PipeWire desktops if the PulseAudio client library
+(`libpulse`) is installed. `AUDIO_BACKEND` picks another one. It's output only,
+with no microphone input.
 
 Brief dropouts can happen while applications launch; see
 [this issue](https://github.com/CustomDrumDestroyer/rv530-qemu/issues/2).
