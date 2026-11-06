@@ -1,9 +1,9 @@
 # Building from Source
 
-`scripts/setup-qemu.sh` downloads QEMU 11.1.2, adds the device and the
-patches, and builds `build-qemu/qemu-11.1.2/build/qemu-system-x86_64` and
-the option ROM. `snowleopard/build-ovmf.sh` builds OVMF with the card's
-graphics driver into `snowleopard/work/fw/`.
+`scripts/setup-qemu.sh` downloads QEMU 11.1.3 and adds the device and the
+patches. Then it builds `build-qemu/qemu-11.1.3/build/qemu-system-x86_64` and
+the option ROM. `snowleopard/build-ovmf.sh` builds OVMF with the graphics
+driver of the card into `snowleopard/work/fw/`.
 
 ## Linux (Ubuntu 24.04)
 
@@ -16,8 +16,9 @@ scripts/setup-qemu.sh
 snowleopard/build-ovmf.sh
 ```
 
-Other distributions: the same packages by their names (Arch: `shaderc`,
-`vulkan-headers`, `gtk3`, `edk2-ovmf`, and so on).
+Other distributions: install the same packages with their names in that
+distribution (Arch: `shaderc`, `vulkan-headers`, `gtk3`, `edk2-ovmf`, and
+more).
 
 ## Apple silicon Mac (Homebrew)
 
@@ -31,8 +32,8 @@ snowleopard/build-ovmf.sh
 
 ## Intel Mac (MacPorts)
 
-Homebrew's installer no longer runs on Intel Macs; install
-[MacPorts](https://www.macports.org/install.php), then:
+The Homebrew installer does not run on Intel Macs now. Install
+[MacPorts](https://www.macports.org/install.php). Then run:
 
 ```
 sudo port install ninja meson pkgconfig glib2 libpixman libslirp libpng libsdl2 python313 \
@@ -56,7 +57,7 @@ On macOS, add `CC=clang`.
 
 ## Making a package
 
-`scripts/package/build-release.sh NAME OUTDIR` builds a relocatable package
-like the ones on the Releases page. Pushing a tag such as `v2026.11.02` runs
-`.github/workflows/release.yml`, which builds all three and publishes a
-release.
+`scripts/package/build-release.sh NAME OUTDIR` builds a relocatable package,
+the same as the packages on the Releases page. When you push a tag such as
+`v2026.11.02`, `.github/workflows/release.yml` runs. It builds all three
+packages and publishes a release.
