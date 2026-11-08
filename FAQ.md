@@ -2,7 +2,7 @@
 
 **Does it need Apple software or ROM images?**
 You need only your own Mac OS X install media and the SMC key. The project
-makes the option ROM of the card itself (`scripts/atombios/mkrom.py`).
+makes the option ROMs of both emulated cards itself (`scripts/atombios/`).
 `make-opencore.sh` downloads OpenCore from its official releases.
 
 **Why a Radeon X1600?**
@@ -30,9 +30,8 @@ development.
 
 **Does it emulate other GPUs?**
 An experimental second device emulates an ATI Radeon HD 5770 (Evergreen). Mac
-OS X 10.6 and 10.7 run on it with Quartz Extreme and Core Image. It needs a
-VBIOS dump of the Apple card, which the project does not include. See
-`docs/EVERGREEN.md` in the repository.
+OS X 10.6 and 10.7 run on it with Quartz Extreme and Core Image. It uses a synthetic AtomBIOS, so you do not need a VBIOS dump.
+See `docs/EVERGREEN.md` in the repository.
 
 **Which resolutions and refresh rates are available?**
 Up to 2560x1600, from the EDID of the card. The default rate is 60 Hz. For
