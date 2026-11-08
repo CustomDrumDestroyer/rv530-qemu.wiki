@@ -1,7 +1,7 @@
 # FAQ
 
 **Does it need Apple software or ROM images?**
-You need only your own Mac OS X 10.6 install media and the SMC key. The project
+You need only your own Mac OS X install media and the SMC key. The project
 makes the option ROM of the card itself (`scripts/atombios/mkrom.py`).
 `make-opencore.sh` downloads OpenCore from its official releases.
 
@@ -16,8 +16,23 @@ device properties that OpenCore adds. The guest agent (drag and drop,
 clipboard, resizing) is optional.
 
 **Does it run other versions of Mac OS X?**
-We tested Snow Leopard (10.6.7 and 10.6.8). Linux guests with the `radeon`
-driver also work. They were the reference during development.
+Yes. We tested these versions:
+
+| Version | Result |
+| --- | --- |
+| 10.5.0 (Leopard) | Quartz Extreme and Core Image work. The installation needs some manual steps |
+| 10.6.7 and 10.6.8 (Snow Leopard) | The main target. All features work |
+| 10.7.5 (Lion) | Quartz Extreme and Core Image work, also Mission Control and Launchpad |
+
+The README of `snowleopard/` tells how to install 10.5 and 10.7. Linux guests
+with the `radeon` driver also work. They were the reference during
+development.
+
+**Does it emulate other GPUs?**
+An experimental second device emulates an ATI Radeon HD 5770 (Evergreen). Mac
+OS X 10.6 and 10.7 run on it with Quartz Extreme and Core Image. It needs a
+VBIOS dump of the Apple card, which the project does not include. See
+`docs/EVERGREEN.md` in the repository.
 
 **Which resolutions and refresh rates are available?**
 Up to 2560x1600, from the EDID of the card. The default rate is 60 Hz. For

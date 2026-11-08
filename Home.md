@@ -1,7 +1,8 @@
 # rv530-qemu wiki
 
 rv530-qemu runs **Mac OS X 10.6 Snow Leopard** in QEMU with **Quartz Extreme
-and Core Image enabled**. You do not need GPU passthrough. The project emulates
+and Core Image enabled**. Mac OS X 10.5 (Leopard) and 10.7 (Lion) also run (see
+the [[FAQ]]). You do not need GPU passthrough. The project emulates
 an ATI Radeon X1600 (RV530). The emulation is sufficiently accurate for the ATI
 drivers from Apple to use it, without changes to the drivers. The 3D work of
 the card runs on your GPU through Vulkan.
