@@ -23,6 +23,7 @@ Yes. We tested these versions:
 | 10.5.0 (Leopard) | Quartz Extreme and Core Image work. The installation needs some manual steps |
 | 10.6.7 and 10.6.8 (Snow Leopard) | The main target. All features work |
 | 10.7.5 (Lion) | Quartz Extreme and Core Image work, also Mission Control and Launchpad |
+| OS X 10.9 (Mavericks) | Only on the experimental HD 5770 (see below). Quartz Extreme, Core Image, and OpenCL compute work |
 
 The README of `snowleopard/` tells how to install 10.5 and 10.7. Linux guests
 with the `radeon` driver also work. They were the reference during
@@ -30,8 +31,11 @@ development.
 
 **Does it emulate other GPUs?**
 An experimental second device emulates an ATI Radeon HD 5770 (Evergreen). Mac
-OS X 10.6 and 10.7 run on it with Quartz Extreme and Core Image. It uses a synthetic AtomBIOS, so you do not need a VBIOS dump.
-See `docs/EVERGREEN.md` in the repository.
+OS X 10.6, 10.7, and OS X 10.9 (Mavericks) run on it with Quartz Extreme and
+Core Image. In 10.9, Core Image uses OpenCL. The device runs these compute
+shaders on your GPU. It uses a synthetic AtomBIOS, so you do not need a VBIOS
+dump. See `docs/EVERGREEN.md` in the repository. It has screenshots of
+Mavericks.
 
 **Which resolutions and refresh rates are available?**
 Up to 2560x1600, from the EDID of the card. The default rate is 60 Hz. For
