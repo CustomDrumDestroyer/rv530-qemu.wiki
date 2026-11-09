@@ -32,6 +32,7 @@ and tests.
 | x86_64 Linux | KVM (fastest) | Vulkan on your GPU | **Most stable**: the reference host. We develop and test the project mostly on this host |
 | Intel Mac | Hypervisor.framework | Vulkan on MoltenVK | Newer and less tested |
 | Apple silicon Mac | TCG emulation (several times slower) | Vulkan on MoltenVK | **Least stable**: TCG emulates the CPU of the guest. Problems that depend on timing (stalls, stale screen content) occur on this host first |
+| x86_64 Windows 10 or 11 | TCG emulation (several times slower), in the MSYS2 shell | Vulkan on your GPU (not tested yet), or the CPU path | **Experimental**: see "Windows hosts" in the README |
 
 If you can select the host, use an x86_64 Linux host.
 
