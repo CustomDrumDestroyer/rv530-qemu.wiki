@@ -4,6 +4,7 @@
 - [[Getting Started]]
 - [[Installing Snow Leopard]]
 - [[Features]]
+- [[Radeon HD 5770 and Mavericks]]
 - [[Building from Source]]
 - [[Troubleshooting]]
 - [[FAQ]]

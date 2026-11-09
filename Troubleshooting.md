@@ -54,6 +54,34 @@ With several vCPUs, the on-demand sshd of Snow Leopard sometimes does not
 start early in the boot. `snowleopard/README.md` ("ssh into the guest") shows
 how to run sshd as a plain LaunchDaemon.
 
+## Mavericks stops before the Apple logo, with no message
+
+The kernel cache of the Mavericks volume is missing or incomplete. The
+`boot.efi` of 10.9 then stops with no message. Start the installer again, and
+run `kextcache` with `-prelinked-kernel` for the Mavericks volume (see
+[[Radeon HD 5770 and Mavericks]]).
+
+## ssh into Mavericks closes at once
+
+The sshd of 10.9 offers the AES-GCM ciphers, but it fails when a client selects
+one. Select another cipher, and allow the RSA host key:
+
+```
+ssh -c aes128-ctr -o HostKeyAlgorithms=+ssh-rsa -p <port> <user>@127.0.0.1
+```
+
+## The Escape key does not work in Mavericks
+
+When Speakable Items is on, Escape is its listening key. A round window with
+"Esc" then shows on the screen. Turn off Speakable Items in System Preferences
+→ Accessibility.
+
+## The first boot after an update is slow, or the guest panics
+
+An update can change the shaders of the device. Then the first boot compiles
+all pipelines again. Do this boot with `SMP=1`. Later boots use the cache in
+`~/.cache/rv530/evergreen`.
+
 ## Do you still have a problem?
 
 [Open an issue](https://github.com/CustomDrumDestroyer/rv530-qemu/issues).

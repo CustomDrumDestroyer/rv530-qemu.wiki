@@ -34,8 +34,8 @@ An experimental second device emulates an ATI Radeon HD 5770 (Evergreen). Mac
 OS X 10.6, 10.7, and OS X 10.9 (Mavericks) run on it with Quartz Extreme and
 Core Image. In 10.9, Core Image uses OpenCL. The device runs these compute
 shaders on your GPU. It uses a synthetic AtomBIOS, so you do not need a VBIOS
-dump. See `docs/EVERGREEN.md` in the repository. It has screenshots of
-Mavericks.
+dump. See [[Radeon HD 5770 and Mavericks]], and `docs/EVERGREEN.md` in the
+repository.
 
 **Which resolutions and refresh rates are available?**
 Up to 2560x1600, from the EDID of the card. The default rate is 60 Hz. For

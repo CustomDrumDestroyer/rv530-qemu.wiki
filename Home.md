@@ -2,8 +2,8 @@
 
 rv530-qemu runs **Mac OS X 10.6 Snow Leopard** in QEMU with **Quartz Extreme
 and Core Image enabled**. Mac OS X 10.5 (Leopard) and 10.7 (Lion) also run.
-OS X 10.9 (Mavericks) runs on the experimental Radeon HD 5770 device (see the
-[[FAQ]]). You do not need GPU passthrough. The project emulates
+OS X 10.9 (Mavericks) runs on the experimental Radeon HD 5770 device (see
+[[Radeon HD 5770 and Mavericks]]). You do not need GPU passthrough. The project emulates
 an ATI Radeon X1600 (RV530). The emulation is sufficiently accurate for the ATI
 drivers from Apple to use it, without changes to the drivers. The 3D work of
 the card runs on your GPU through Vulkan.
@@ -18,7 +18,9 @@ the card runs on your GPU through Vulkan.
    accelerated desktop.
 3. **[[Features]]**: the items that you can turn on in the VM, for example drag
    and drop, clipboard sync, resizing, and sound.
-4. **[[Troubleshooting]]** and the **[[FAQ]]**: use them when something does
+4. **[[Radeon HD 5770 and Mavericks]]**: the second, experimental device, and
+   OS X 10.9.
+5. **[[Troubleshooting]]** and the **[[FAQ]]**: use them when something does
    not work or when you have a question.
 
 For developers: **[[Building from Source]]**, and the
